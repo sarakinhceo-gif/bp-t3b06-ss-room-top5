@@ -13,7 +13,7 @@ div[data-post-index-navigation="true"] { display:block !important; visibility:vi
 div[data-post-index-navigation="true"] a { display:inline-flex !important; visibility:visible !important; align-items:center; padding:8px 14px; border:1px solid currentColor; border-radius:6px; background:Canvas; color:CanvasText; text-decoration:none; }
 nav.pager, nav.post-pager, nav[data-site-documents="true"] { display:flex !important; visibility:visible !important; flex-wrap:wrap; gap:12px; padding:16px 0; }
 nav.pager a, nav.post-pager a, nav[data-site-documents="true"] a { display:inline-flex !important; visibility:visible !important; align-items:center; padding:6px 10px; color:inherit; }
-:where(article, .content) :where(img[width][height]) { max-width:100%; height:auto; }
+:where(main, article, .content) :where(img), :where(body) > :where(img) { max-width:100%; height:auto; }
 </style>  <meta property="og:title" content="웹사이트 검색 엔진 최적화를 위한 네트워크 대역폭 및 데이터 흐름 최적화 방안">
   <meta property="og:description" content="웹사이트의 서버 응답 속도가 현저히 느려지면 검색 엔진의 봇이 페이지를 정상적으로 수집하지 못하는 상황이 발생합니다. 특히 대규모 데이터를 다루는 포털 사이트라면 네트워크의 안정성이 무엇보다 중요합니다.">
   <meta property="og:type" content="website">
